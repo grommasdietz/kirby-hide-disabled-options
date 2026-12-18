@@ -1,0 +1,25 @@
+{
+    "name": "grommasdietz/custom-page-options",
+    "description": "Hides the options in the menu of a page that its blueprint or the role of the user turns off",
+    "type": "kirby-plugin",
+    "license": "proprietary",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Grommas Dietz",
+            "email": "info@grommas-dietz.com",
+            "homepage": "https://grommas-dietz.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "GrommasDietz\\PageOptions\\": "src/"
+        }
+    },
+    "require": {
+        "getkirby/composer-installer": "^1.2"
+    },
+    "conflict": {
+        "getkirby/cms": "<6.0.1 || >=7.0"
+    }
+}

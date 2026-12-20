@@ -29,7 +29,7 @@ labels: bug
 
 ## Setup details
 
-**Kirby Page Options version**
+**Kirby Hide Disabled Options version**
 
 <!-- Plugin version or commit hash. -->
 

@@ -237,7 +237,7 @@ final class TestEnvironment
         $app->impersonate('kirby');
 
         $app->users()->create([
-            'email' => 'admin@kirby-page-options.test',
+            'email' => 'admin@kirby-hide-disabled-options.test',
             'name' => 'Test Admin',
             'role' => 'admin',
             'password' => 'playwright',

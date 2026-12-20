@@ -1,7 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
 function defaultWebPort() {
-  const repoName = process.cwd().split(/[/\\]/).pop() ?? "kirby-page-options";
+  const repoName = process.cwd().split(/[/\\]/).pop() ?? "kirby-hide-disabled-options";
   let hash = 0;
 
   for (const character of repoName) {

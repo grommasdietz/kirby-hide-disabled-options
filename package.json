@@ -1,5 +1,5 @@
 {
-  "name": "kirby-page-options",
+  "name": "kirby-hide-disabled-options",
   "version": "1.0.0",
   "description": "Hides the options in the menu of a page that its blueprint or the role of the user turns off",
   "license": "SEE LICENSE IN LICENSE.md",

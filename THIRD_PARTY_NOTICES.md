@@ -1,6 +1,6 @@
 # Third-party notices
 
-Kirby Page Options uses the following third-party dependencies:
+Kirby Hide Disabled Options uses the following third-party dependencies:
 
 ---
 

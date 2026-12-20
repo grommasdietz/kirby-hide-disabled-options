@@ -21,7 +21,7 @@ use GrommasDietz\PageOptions\Tests\Support\TestEnvironment;
 try {
     $kirby = TestEnvironment::boot();
 
-    if ($kirby->plugin('grommasdietz/page-options') === null) {
+    if ($kirby->plugin('grommasdietz/hide-disabled-options') === null) {
         throw new RuntimeException('Plugin registration failed.');
     }
 

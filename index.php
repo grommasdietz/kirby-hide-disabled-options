@@ -30,7 +30,7 @@ if (!class_exists(\GrommasDietz\PageOptions\Dropdown\PageSettingsDropdownControl
 }
 
 App::plugin(
-    name: 'grommasdietz/page-options',
+    name: 'grommasdietz/hide-disabled-options',
     extends: [
         'areas' => [
             'site' => fn (): array => [

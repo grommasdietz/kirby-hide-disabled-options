@@ -17,7 +17,7 @@ final class PlaygroundTest extends TestCase
 
     public function testPluginRegistersWithKirby(): void
     {
-        $this->assertNotNull($this->kirby->plugin('grommasdietz/page-options'));
+        $this->assertNotNull($this->kirby->plugin('grommasdietz/hide-disabled-options'));
     }
 
     public function testHomePageCanBeLoaded(): void
@@ -32,7 +32,7 @@ final class PlaygroundTest extends TestCase
     {
         // Clean up any leftover test users from a prior run
         // (prepareAccounts is non-destructive to support seeded users)
-        foreach (['primary-admin@kirby-page-options.test', 'secondary-admin@kirby-page-options.test'] as $email) {
+        foreach (['primary-admin@kirby-hide-disabled-options.test', 'secondary-admin@kirby-hide-disabled-options.test'] as $email) {
             $existing = $this->kirby->user($email);
             $existing?->delete();
         }
@@ -42,14 +42,14 @@ final class PlaygroundTest extends TestCase
         $this->assertGreaterThanOrEqual(1, $seededCount);
 
         $primaryAdmin = $this->kirby->users()->create([
-            'email' => 'primary-admin@kirby-page-options.test',
+            'email' => 'primary-admin@kirby-hide-disabled-options.test',
             'name' => 'Primary Admin',
             'role' => 'admin',
             'password' => 'test-password',
         ]);
 
         $secondaryAdmin = $this->kirby->users()->create([
-            'email' => 'secondary-admin@kirby-page-options.test',
+            'email' => 'secondary-admin@kirby-hide-disabled-options.test',
             'name' => 'Secondary Admin',
             'role' => 'admin',
             'password' => 'test-password',
@@ -63,7 +63,7 @@ final class PlaygroundTest extends TestCase
 
         $this->assertCount($seededCount + 1, $this->kirby->users());
         $this->assertNotNull(
-            $this->kirby->user('primary-admin@kirby-page-options.test')
+            $this->kirby->user('primary-admin@kirby-hide-disabled-options.test')
         );
 
         // Clean up test-created user so it doesn't persist on disk

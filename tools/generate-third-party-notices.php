@@ -102,8 +102,8 @@ if (is_file($outFile)) {
 
 $hasSections = count($sections) > 0;
 $intro = $hasSections
-    ? 'Kirby Page Options uses the following third-party dependencies:'
-    : 'Kirby Page Options does not use any generated third-party dependency notices.';
+    ? 'Kirby Hide Disabled Options uses the following third-party dependencies:'
+    : 'Kirby Hide Disabled Options does not use any generated third-party dependency notices.';
 
 $header = <<<MD
 # Third-party notices

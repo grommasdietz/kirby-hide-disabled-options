@@ -3,7 +3,7 @@
     "description": "Hides the options in the menu of a page that its blueprint or the role of the user turns off",
     "version": "1.0.0",
     "type": "kirby-plugin",
-    "license": "proprietary",
+    "license": "MIT",
     "authors": [
         {
             "name": "Grommas Dietz",

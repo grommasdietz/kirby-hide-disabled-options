@@ -1,15 +1,20 @@
-# Page Options
+# Kirby Page Options
 
 Hides the options in the menu of a page that its blueprint or the role of the user turns off. Kirby shows them disabled.
-
-## Classification
-
-- Scope: `project-specific (custom)`
-- Mode: `mandatory`
 
 ## Requirements
 
 - Kirby 6.0.1 or later, below 7. Checked against Kirby 6.0.2
+- PHP 8.3 or later
+
+## Installation
+
+The repository is private for now. Add it to the `composer.json` of the site and require the plugin:
+
+```bash
+composer config repositories.kirby-page-options vcs https://github.com/grommasdietz/kirby-page-options
+composer require grommasdietz/kirby-page-options:dev-main
+```
 
 ---
 
@@ -64,7 +69,7 @@ This applies to all pages in the Panel, also to those of the website. Menus of f
 
 ## Tests
 
-`composer verify:page-options` runs [tests/options.php](tests/options.php), which is part of `composer verify`. It creates a temporary site and checks hidden, disabled, role-based and empty menus.
+`composer test:checks` runs [tests/options.php](tests/options.php), which is part of `composer verify`. It creates a temporary site and checks hidden, disabled, role-based and empty menus.
 
 ---
 
@@ -77,4 +82,4 @@ This applies to all pages in the Panel, also to those of the website. Menus of f
 
 ## License
 
-[GD Proprietary License](LICENSE.md) © 2026 Grommas Dietz
+[GD Commercial Plugin License](LICENSE.md) © 2026 Grommas Dietz

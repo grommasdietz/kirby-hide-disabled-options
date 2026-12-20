@@ -3,9 +3,9 @@
 use Kirby\Cms\App;
 use Kirby\Filesystem\Dir;
 
-// Runs the plugin with the other plugins of the site
-$base = dirname(__DIR__, 4);
-require $base . '/vendor/autoload.php';
+// Runs the plugin with the plugins it is installed with for development
+require dirname(__DIR__) . '/vendor/autoload.php';
+$plugins = require __DIR__ . '/Support/plugins.php';
 $root = sys_get_temp_dir() . '/page-options-' . bin2hex(random_bytes(6));
 
 $check = static function (bool $condition, string $message): void {
@@ -17,9 +17,9 @@ $check = static function (bool $condition, string $message): void {
 $disabled = static fn (string ...$options): array => array_fill_keys($options, false);
 
 // a fresh app for each request
-$boot = static function (array $query = []) use ($base, $root, $disabled): App {
+$boot = static function (array $query = []) use ($plugins, $root, $disabled): App {
     $app = new App([
-        'roots' => ['index' => $root, 'plugins' => $base . '/site/plugins', 'runtime' => $root . '/runtime'],
+        'roots' => ['index' => $root, 'plugins' => $plugins, 'runtime' => $root . '/runtime'],
         'blueprints' => [
             'pages/free'   => ['title' => 'Free'],
             'pages/record' => ['title' => 'Record', 'options' => [

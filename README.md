@@ -1,6 +1,6 @@
 # Kirby Hide Disabled Options
 
-Hide the options of a page menu in the [Kirby CMS](https://getkirby.com) Panel that its blueprint or the user's role turns off. Kirby shows them disabled.
+Hide disabled options in the page and file menus of the [Kirby CMS](https://getkirby.com) Panel, where the blueprint or the user's role turns them off. Kirby shows them grayed out. Each blueprint decides whether its menu hides them.
 
 ## Requirements
 
@@ -18,7 +18,7 @@ composer require grommasdietz/kirby-hide-disabled-options
 
 ## Quickstart
 
-There is nothing to configure. Turn options off in a page blueprint as usual:
+Turn options off in a page blueprint as usual, and add `hideDisabledOptions`:
 
 ```yaml
 # site/blueprints/pages/note.yml
@@ -27,13 +27,14 @@ options:
   delete:
     "*": false
     admin: true
+hideDisabledOptions: true
 ```
 
-The menu of a note then has no **Duplicate**, and **Delete** only for admins. Options that are allowed but not possible at the moment stay disabled, see [usage](docs/usage/index.md).
+The menu of a note then has no **Duplicate**, and **Delete** only for admins. Options that are allowed but not possible at the moment stay disabled. File blueprints take the same option, see [usage](docs/usage/index.md).
 
 ### Documentation
 
-- [Usage](docs/usage/index.md): Which options are hidden and which stay disabled
+- [Usage](docs/usage/index.md): The option for pages and files, which options are hidden and which stay disabled
 - [Architecture](docs/usage/architecture.md): How the plugin builds on Kirby
 
 All guides, including [contributions](docs/contributions/index.md) and [maintenance](docs/maintenance/index.md), are listed in the [documentation](docs/index.md).

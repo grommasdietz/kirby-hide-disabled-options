@@ -1,5 +1,6 @@
 <?php
 
+use GrommasDietz\PageOptions\Dropdown\FileSettingsDropdownController;
 use GrommasDietz\PageOptions\Dropdown\PageSettingsDropdownController;
 use Kirby\Cms\App;
 
@@ -38,6 +39,22 @@ App::plugin(
                     'page' => [
                         'pattern' => 'pages/(:any)',
                         'options' => PageSettingsDropdownController::class,
+                    ],
+                    'page.file' => [
+                        'pattern' => '(pages/[^/]+)/files/(:any)',
+                        'options' => FileSettingsDropdownController::class,
+                    ],
+                    'site.file' => [
+                        'pattern' => '(site)/files/(:any)',
+                        'options' => FileSettingsDropdownController::class,
+                    ],
+                ],
+            ],
+            'users' => fn (): array => [
+                'dropdowns' => [
+                    'user.file' => [
+                        'pattern' => '(users/[^/]+)/files/(:any)',
+                        'options' => FileSettingsDropdownController::class,
                     ],
                 ],
             ],

@@ -1,6 +1,6 @@
 {
   "name": "grommasdietz/kirby-hide-disabled-options",
-  "description": "Hides the options in the menu of a page that its blueprint or the role of the user turns off",
+  "description": "Hides the options in page and file menus that the blueprint or the role of the user turns off, where the blueprint asks for it",
   "version": "1.0.0",
   "type": "kirby-plugin",
   "license": "MIT",
